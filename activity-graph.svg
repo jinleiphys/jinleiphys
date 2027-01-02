@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="300" viewBox="0 0 860 300" role="img" aria-label="Contribution activity">
+<style>text{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Helvetica,Arial,sans-serif}.t{font-size:17px;font-weight:600}.a{font-size:11.5px}</style>
+<defs><linearGradient id="agl" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#C77E9B" stop-opacity="0.30"/><stop offset="1" stop-color="#C77E9B" stop-opacity="0.02"/></linearGradient></defs>
+<rect x="0.5" y="0.5" width="859" height="299" rx="10" fill="#ffffff" stroke="#d8dee4"/>
+<text x="32" y="40" class="t" fill="#C77E9B">Contribution activity</text>
+<line x1="52" y1="256.0" x2="834" y2="256.0" stroke="#d8dee4" stroke-width="1"/>
+<text x="42" y="260.0" class="a" text-anchor="end" fill="#8b949e">0</text>
+<line x1="52" y1="207.5" x2="834" y2="207.5" stroke="#d8dee4" stroke-width="1" stroke-dasharray="3 4"/>
+<text x="42" y="211.5" class="a" text-anchor="end" fill="#8b949e">23</text>
+<line x1="52" y1="159.0" x2="834" y2="159.0" stroke="#d8dee4" stroke-width="1" stroke-dasharray="3 4"/>
+<text x="42" y="163.0" class="a" text-anchor="end" fill="#8b949e">46</text>
+<line x1="52" y1="110.5" x2="834" y2="110.5" stroke="#d8dee4" stroke-width="1" stroke-dasharray="3 4"/>
+<text x="42" y="114.5" class="a" text-anchor="end" fill="#8b949e">69</text>
+<line x1="52" y1="62.0" x2="834" y2="62.0" stroke="#d8dee4" stroke-width="1" stroke-dasharray="3 4"/>
+<text x="42" y="66.0" class="a" text-anchor="end" fill="#8b949e">92</text>
+<path d="M52.0,207.5 C60.7,220.2 69.4,237.7 78.1,245.5 C86.8,253.2 95.4,253.9 104.1,253.9 C112.8,253.9 121.5,253.9 130.2,247.6 C138.9,241.2 147.6,238.1 156.3,207.5 C165.0,176.9 173.6,64.1 182.3,64.1 C191.0,64.1 199.7,146.7 208.4,171.7 C217.1,196.6 225.8,205.6 234.5,213.8 C243.2,222.1 251.8,217.8 260.5,224.4 C269.2,231.0 277.9,256.0 286.6,256.0 C295.3,256.0 304.0,256.0 312.7,253.9 C321.4,251.8 330.0,241.9 338.7,237.0 C347.4,232.1 356.1,224.4 364.8,224.4 C373.5,224.4 382.2,237.3 390.9,239.1 C399.6,240.9 408.2,240.1 416.9,241.2 C425.6,242.4 434.3,247.2 443.0,249.7 C451.7,252.1 460.4,256.0 469.1,256.0 C477.8,256.0 486.4,252.5 495.1,247.6 C503.8,242.6 512.5,231.0 521.2,226.5 C529.9,221.9 538.6,220.2 547.3,220.2 C556.0,220.2 564.6,222.3 573.3,224.4 C582.0,226.5 590.7,231.0 599.4,232.8 C608.1,234.6 616.8,233.9 625.5,234.9 C634.2,236.0 642.8,239.1 651.5,239.1 C660.2,239.1 668.9,226.5 677.6,226.5 C686.3,226.5 695.0,239.1 703.7,239.1 C712.4,239.1 721.0,226.5 729.7,226.5 C738.4,226.5 747.1,232.1 755.8,237.0 C764.5,241.9 773.2,256.0 781.9,256.0 C790.6,256.0 799.2,256.0 807.9,256.0 C816.6,256.0 825.3,256.0 834.0,256.0 L834.0,256 L52.0,256 Z" fill="url(#agl)"/>
+<path d="M52.0,207.5 C60.7,220.2 69.4,237.7 78.1,245.5 C86.8,253.2 95.4,253.9 104.1,253.9 C112.8,253.9 121.5,253.9 130.2,247.6 C138.9,241.2 147.6,238.1 156.3,207.5 C165.0,176.9 173.6,64.1 182.3,64.1 C191.0,64.1 199.7,146.7 208.4,171.7 C217.1,196.6 225.8,205.6 234.5,213.8 C243.2,222.1 251.8,217.8 260.5,224.4 C269.2,231.0 277.9,256.0 286.6,256.0 C295.3,256.0 304.0,256.0 312.7,253.9 C321.4,251.8 330.0,241.9 338.7,237.0 C347.4,232.1 356.1,224.4 364.8,224.4 C373.5,224.4 382.2,237.3 390.9,239.1 C399.6,240.9 408.2,240.1 416.9,241.2 C425.6,242.4 434.3,247.2 443.0,249.7 C451.7,252.1 460.4,256.0 469.1,256.0 C477.8,256.0 486.4,252.5 495.1,247.6 C503.8,242.6 512.5,231.0 521.2,226.5 C529.9,221.9 538.6,220.2 547.3,220.2 C556.0,220.2 564.6,222.3 573.3,224.4 C582.0,226.5 590.7,231.0 599.4,232.8 C608.1,234.6 616.8,233.9 625.5,234.9 C634.2,236.0 642.8,239.1 651.5,239.1 C660.2,239.1 668.9,226.5 677.6,226.5 C686.3,226.5 695.0,239.1 703.7,239.1 C712.4,239.1 721.0,226.5 729.7,226.5 C738.4,226.5 747.1,232.1 755.8,237.0 C764.5,241.9 773.2,256.0 781.9,256.0 C790.6,256.0 799.2,256.0 807.9,256.0 C816.6,256.0 825.3,256.0 834.0,256.0" fill="none" stroke="#C77E9B" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="52.0" cy="207.5" r="3" fill="#ffffff" stroke="#5E9C82" stroke-width="2"/>
+<text x="52.0" y="278" class="a" text-anchor="middle" fill="#8b949e">Dec 3</text>
+<circle cx="78.1" cy="245.5" r="3" fill="#ffffff" stroke="#5E9C82" stroke-width="2"/>
+<circle cx="104.1" cy="253.9" r="3" fill="#ffffff" stroke="#5E9C82" stroke-width="2"/>
+<circle cx="130.2" cy="247.6" r="3" fill="#ffffff" stroke="#5E9C82" stroke-width="2"/>
+<circle cx="156.3" cy="207.5" r="3" fill="#ffffff" stroke="#5E9C82" stroke-width="2"/>
+<circle cx="182.3" cy="64.1" r="3" fill="#ffffff" stroke="#5E9C82" stroke-width="2"/>
+<text x="182.3" y="278" class="a" text-anchor="middle" fill="#8b949e">Dec 8</text>
+<circle cx="208.4" cy="171.7" r="3" fill="#ffffff" stroke="#5E9C82" stroke-width="2"/>
+<circle cx="234.5" cy="213.8" r="3" fill="#ffffff" stroke="#5E9C82" stroke-width="2"/>
+<circle cx="260.5" cy="224.4" r="3" fill="#ffffff" stroke="#5E9C82" stroke-width="2"/>
+<circle cx="286.6" cy="256.0" r="3" fill="#ffffff" stroke="#5E9C82" stroke-width="2"/>
+<circle cx="312.7" cy="253.9" r="3" fill="#ffffff" stroke="#5E9C82" stroke-width="2"/>
+<text x="312.7" y="278" class="a" text-anchor="middle" fill="#8b949e">Dec 13</text>
+<circle cx="338.7" cy="237.0" r="3" fill="#ffffff" stroke="#5E9C82" stroke-width="2"/>
+<circle cx="364.8" cy="224.4" r="3" fill="#ffffff" stroke="#5E9C82" stroke-width="2"/>
+<circle cx="390.9" cy="239.1" r="3" fill="#ffffff" stroke="#5E9C82" stroke-width="2"/>
+<circle cx="416.9" cy="241.2" r="3" fill="#ffffff" stroke="#5E9C82" stroke-width="2"/>
+<circle cx="443.0" cy="249.7" r="3" fill="#ffffff" stroke="#5E9C82" stroke-width="2"/>
+<text x="443.0" y="278" class="a" text-anchor="middle" fill="#8b949e">Dec 18</text>
+<circle cx="469.1" cy="256.0" r="3" fill="#ffffff" stroke="#5E9C82" stroke-width="2"/>
+<circle cx="495.1" cy="247.6" r="3" fill="#ffffff" stroke="#5E9C82" stroke-width="2"/>
+<circle cx="521.2" cy="226.5" r="3" fill="#ffffff" stroke="#5E9C82" stroke-width="2"/>
+<circle cx="547.3" cy="220.2" r="3" fill="#ffffff" stroke="#5E9C82" stroke-width="2"/>
+<circle cx="573.3" cy="224.4" r="3" fill="#ffffff" stroke="#5E9C82" stroke-width="2"/>
+<text x="573.3" y="278" class="a" text-anchor="middle" fill="#8b949e">Dec 23</text>
+<circle cx="599.4" cy="232.8" r="3" fill="#ffffff" stroke="#5E9C82" stroke-width="2"/>
+<circle cx="625.5" cy="234.9" r="3" fill="#ffffff" stroke="#5E9C82" stroke-width="2"/>
+<circle cx="651.5" cy="239.1" r="3" fill="#ffffff" stroke="#5E9C82" stroke-width="2"/>
+<circle cx="677.6" cy="226.5" r="3" fill="#ffffff" stroke="#5E9C82" stroke-width="2"/>
+<circle cx="703.7" cy="239.1" r="3" fill="#ffffff" stroke="#5E9C82" stroke-width="2"/>
+<text x="703.7" y="278" class="a" text-anchor="middle" fill="#8b949e">Dec 28</text>
+<circle cx="729.7" cy="226.5" r="3" fill="#ffffff" stroke="#5E9C82" stroke-width="2"/>
+<circle cx="755.8" cy="237.0" r="3" fill="#ffffff" stroke="#5E9C82" stroke-width="2"/>
+<circle cx="781.9" cy="256.0" r="3" fill="#ffffff" stroke="#5E9C82" stroke-width="2"/>
+<circle cx="807.9" cy="256.0" r="3" fill="#ffffff" stroke="#5E9C82" stroke-width="2"/>
+<circle cx="834.0" cy="256.0" r="3" fill="#ffffff" stroke="#5E9C82" stroke-width="2"/>
+<text x="834.0" y="278" class="a" text-anchor="middle" fill="#8b949e">Jan 2</text>
+</svg>
